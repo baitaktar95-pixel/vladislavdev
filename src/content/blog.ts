@@ -34,6 +34,300 @@ export type LocalizedPost = {
 
 export const posts: BlogPost[] = [
   {
+      slug: "sayt-k-prazdnichnym-prodazham",
+      emoji: "🎁",
+      date: "2026-12-03",
+      ctaHref: "/#contact",
+      i18n: {
+        ru: {
+          title: "Как подготовить сайт к праздничным продажам за две недели",
+          excerpt: "Декабрь — месяц, когда люди покупают больше всего, а сайт часто к этому не готов. Что проверить и поправить заранее, чтобы праздничный поток не прошёл мимо.",
+          readTime: "5 мин",
+          ctaLabel: "Подготовить сайт",
+          intro: "В декабре люди ищут подарки, заказывают продукты к столу, бронируют столики и записываются в салоны. Поиск по любой нише растёт, и часть этих людей попадает на ваш сайт. Обидно, если в этот момент там висят цены прошлого года, график без праздничных дней, а форма заявки третью неделю отправляет письма в никуда.",
+          sections: [
+            {
+              heading: "Проверьте, что заявки доходят",
+              body: "Это первое и самое важное. Оставьте на своём сайте тестовую заявку и заказ, если он есть, и посмотрите, пришли ли они вам. Формы ломаются тихо: поменяли почту, истёк пароль, хостинг обновил настройки — а сайт продолжает вежливо писать посетителю «спасибо, мы свяжемся». Я регулярно вижу клиентов, которые теряли заявки месяцами и узнавали об этом случайно."
+            },
+            {
+              heading: "Обновите цены, наличие и график",
+              body: "Человек, который увидел на сайте одну цену, а по телефону услышал другую, чаще всего просто уходит. Пройдитесь по главным страницам и поправьте цены. Добавьте график работы на праздники: работаете ли вы 31 декабря, 1 и 2 января, до скольки. Это вопрос, который задают все, и ответ на сайте снимает десятки звонков."
+            },
+            {
+              heading: "Сделайте праздничное предложение заметным",
+              body: "Если у вас есть подарочные сертификаты, наборы, скидка на предзаказ — вынесите это на первый экран главной страницы. Не в раздел «Акции», куда заходят единицы, а туда, где посетитель смотрит в первые секунды. Одной плашки с понятной выгодой и кнопкой «Заказать» достаточно."
+            },
+            {
+              heading: "Посмотрите сайт с телефона",
+              body: "В праздники с телефона заходит ещё больше людей, чем обычно: в дороге, в очереди, между делами. Откройте свой сайт со смартфона и попробуйте пройти путь клиента: найти товар или услугу, позвонить, оставить заявку. Если где-то пришлось увеличивать текст пальцами или кнопка не нажимается — это нужно поправить до наплыва, а не после."
+            },
+            {
+              heading: "Не затевайте большой ремонт в декабре",
+              body: "Неделю-две до праздников — плохое время для смены дизайна или переезда сайта на новую платформу. Если что-то пойдёт не так, исправлять придётся в самый горячий период. В декабре делайте точечные правки, а большие изменения планируйте на январь, когда спрос затихает."
+            }
+          ],
+          outro: "Если хотите, я посмотрю ваш сайт перед праздниками: проверю заявки, мобильную версию и скорость, подскажу, что поправить в первую очередь. Мелкие правки делаю быстро, чтобы вы успели к сезону. Напишите мне."
+        },
+        en: {
+          title: "How to get your website ready for holiday sales in two weeks",
+          excerpt: "December is the month people buy the most, and websites are often not ready for it. What to check and fix in advance so the holiday rush does not pass you by.",
+          readTime: "5 min",
+          ctaLabel: "Get my site ready",
+          intro: "In December people look for gifts, order food for the table, book restaurant tables and salon appointments. Searches grow in almost every niche, and some of those people land on your website. It is a shame if at that moment it shows last year's prices, opening hours without the holidays, and an enquiry form that has been sending messages into the void for three weeks.",
+          sections: [
+            {
+              heading: "Check that enquiries actually arrive",
+              body: "This comes first. Send a test enquiry through your own site, and a test order if you have a shop, and see whether they reach you. Forms break quietly: an email address changes, a password expires, the hosting updates its settings — and the site keeps politely telling visitors «thank you, we will be in touch». I regularly meet clients who lost enquiries for months and found out by accident."
+            },
+            {
+              heading: "Update prices, stock and opening hours",
+              body: "Someone who sees one price on the site and hears another on the phone usually just leaves. Go through your main pages and correct the prices. Add your holiday schedule: are you open on 31 December, 1 and 2 January, and until what time. Everyone asks this, and having the answer on the site saves dozens of calls."
+            },
+            {
+              heading: "Make the holiday offer impossible to miss",
+              body: "If you have gift vouchers, bundles or a pre-order discount, put them on the first screen of the home page. Not in a «Promotions» section that hardly anyone opens, but where the visitor looks in the first seconds. One banner with a clear benefit and an «Order» button is enough."
+            },
+            {
+              heading: "Look at the site on a phone",
+              body: "Over the holidays even more people browse from phones than usual: on the road, in queues, between errands. Open your site on a smartphone and walk the customer's path: find a product or service, call, send an enquiry. If you had to pinch-zoom the text or a button would not respond, fix it before the rush, not after."
+            },
+            {
+              heading: "Do not start a big rebuild in December",
+              body: "The last couple of weeks before the holidays is a bad time to change the design or move the site to a new platform. If something goes wrong, you will be fixing it during the busiest period. In December make targeted fixes, and plan big changes for January when demand quiets down."
+            }
+          ],
+          outro: "If you like, I can look at your site before the holidays: check the enquiry forms, the mobile version and the speed, and tell you what to fix first. Small fixes I do quickly so you are ready for the season. Write to me."
+        },
+        ro: {
+          title: "Cum pregătești site-ul pentru vânzările de sărbători în două săptămâni",
+          excerpt: "Decembrie este luna în care oamenii cumpără cel mai mult, iar site-urile adesea nu sunt pregătite. Ce să verifici și să corectezi din timp, ca fluxul de sărbători să nu treacă pe lângă tine.",
+          readTime: "5 min",
+          ctaLabel: "Pregătesc site-ul",
+          intro: "În decembrie oamenii caută cadouri, comandă mâncare pentru masa de sărbători, rezervă mese la restaurant și programări la saloane. Căutările cresc în aproape orice domeniu, iar o parte dintre acești oameni ajung pe site-ul tău. Ar fi păcat ca tocmai atunci să afișeze prețurile de anul trecut, un program fără zilele de sărbătoare și un formular care de trei săptămâni trimite cereri în gol.",
+          sections: [
+            {
+              heading: "Verifică dacă cererile chiar ajung",
+              body: "Acesta este primul pas. Trimite o cerere de test prin propriul site, și o comandă de test dacă ai magazin, și vezi dacă ajung la tine. Formularele se strică în tăcere: s-a schimbat adresa de e-mail, a expirat o parolă, hostingul și-a actualizat setările — iar site-ul continuă să-i spună politicos vizitatorului «mulțumim, vă contactăm». Întâlnesc des clienți care au pierdut cereri luni întregi și au aflat întâmplător."
+            },
+            {
+              heading: "Actualizează prețurile, stocul și programul",
+              body: "Cine vede un preț pe site și aude altul la telefon, de cele mai multe ori pur și simplu pleacă. Treci prin paginile principale și corectează prețurile. Adaugă programul de sărbători: lucrezi pe 31 decembrie, 1 și 2 ianuarie, până la ce oră. Toată lumea întreabă asta, iar răspunsul pe site economisește zeci de apeluri."
+            },
+            {
+              heading: "Pune oferta de sărbători la vedere",
+              body: "Dacă ai certificate cadou, seturi sau reducere la precomandă, pune-le pe primul ecran al paginii principale. Nu în secțiunea «Promoții», pe care o deschid puțini, ci acolo unde vizitatorul se uită în primele secunde. Un singur banner cu un beneficiu clar și un buton «Comandă» este suficient."
+            },
+            {
+              heading: "Uită-te la site de pe telefon",
+              body: "De sărbători, și mai mulți oameni intră de pe telefon decât de obicei: pe drum, la coadă, între treburi. Deschide site-ul pe smartphone și parcurge drumul clientului: găsește un produs sau un serviciu, sună, trimite o cerere. Dacă a trebuit să mărești textul cu degetele sau un buton nu răspunde, repară asta înainte de aglomerație, nu după."
+            },
+            {
+              heading: "Nu începe o renovare mare în decembrie",
+              body: "Ultimele două săptămâni dinaintea sărbătorilor sunt un moment prost pentru schimbarea designului sau mutarea site-ului pe altă platformă. Dacă ceva nu merge, vei repara exact în perioada cea mai aglomerată. În decembrie fă corecturi punctuale, iar schimbările mari planifică-le pentru ianuarie, când cererea scade."
+            }
+          ],
+          outro: "Dacă vrei, mă uit la site-ul tău înainte de sărbători: verific formularele, versiunea mobilă și viteza și îți spun ce să corectezi mai întâi. Micile corecturi le fac repede, ca să fii gata pentru sezon. Scrie-mi."
+        }
+      }
+  },
+  {
+      slug: "telegram-mini-app-dlya-magazina",
+      emoji: "📲",
+      date: "2026-12-03",
+      ctaHref: "/#contact",
+      i18n: {
+        ru: {
+          title: "Telegram Mini App: магазин прямо внутри Telegram",
+          excerpt: "Каталог, корзина и заказ открываются в Telegram одной кнопкой, без установки приложений и без сайта. Кому это подходит и чем отличается от обычного бота.",
+          readTime: "5 мин",
+          ctaLabel: "Хочу Mini App",
+          intro: "В Приднестровье и Молдове заказывают через мессенджеры больше, чем через сайты. Человек пишет в Telegram «а это есть?», ему отвечают фотографией, потом ценой, потом спрашивают адрес. Пять сообщений ради одного заказа, и всё это вручную. Mini App убирает эту переписку: клиент нажимает кнопку в боте и попадает в полноценный магазин, не выходя из Telegram.",
+          sections: [
+            {
+              heading: "Что это такое",
+              body: "Mini App — это небольшое веб-приложение, которое открывается внутри Telegram поверх чата. Выглядит как приложение: каталог с фотографиями, фильтры, корзина, оформление заказа. Ничего скачивать не нужно, регистрироваться тоже: Telegram уже знает имя клиента, а номер телефона он передаёт одной кнопкой. Заказ сразу приходит вам в Telegram или в таблицу."
+            },
+            {
+              heading: "Чем это лучше обычного бота",
+              body: "Обычный бот общается кнопками и сообщениями: выберите категорию, выберите товар, нажмите «Далее». Для трёх товаров это терпимо, для сотни уже мучение. Mini App показывает каталог как на сайте: листаешь, смотришь фото, кладёшь в корзину. Покупателю привычно, и он не бросает заказ на середине."
+            },
+            {
+              heading: "Чем это лучше сайта",
+              body: "Сайт нужно найти, открыть, запомнить. Mini App живёт там, где клиент и так проводит время: в Telegram. Ссылку на неё можно закрепить в канале, отправить в рассылке, поставить в описание профиля. Повторный заказ — два нажатия: открыл бота, нажал кнопку. А ещё можно отправить клиенту уведомление о статусе заказа или новой акции прямо в чат."
+            },
+            {
+              heading: "Кому подходит",
+              body: "Магазинам с постоянными покупателями: продукты, бытовая химия, косметика, цветы, кафе с доставкой. Тем, у кого уже есть Telegram-канал с подписчиками и заказы идут в личку. Сервисам с записью: салоны, мастера, автомойки. Если у вас разовые дорогие покупки и клиенты приходят из Google, сайт будет полезнее — но Mini App к нему можно добавить."
+            },
+            {
+              heading: "Сколько это стоит и сколько делается",
+              body: "Простой Mini App с каталогом и заказом в Telegram делается за одну-две недели. Если нужна оплата картой, учёт остатков или личный кабинет с историей заказов — дольше. Товары можно подгрузить из таблицы или с вашего сайта, вручную переносить не обязательно. Цена зависит от количества функций, точную назову после короткого разговора о вашем бизнесе."
+            }
+          ],
+          outro: "У меня есть рабочий пример Mini App, который можно открыть и потрогать: каталог, корзина, оформление заказа. Напишите — покажу и расскажу, как это будет выглядеть для вашего магазина."
+        },
+        en: {
+          title: "Telegram Mini App: a shop right inside Telegram",
+          excerpt: "A catalogue, a cart and checkout that open in Telegram with one tap, with no app to install and no website needed. Who it suits and how it differs from a regular bot.",
+          readTime: "5 min",
+          ctaLabel: "I want a Mini App",
+          intro: "In Transnistria and Moldova people order through messengers more than through websites. A customer writes on Telegram «do you have this?», gets a photo back, then a price, then a question about the address. Five messages for one order, all handled by hand. A Mini App removes that back-and-forth: the customer taps a button in the bot and lands in a full shop without leaving Telegram.",
+          sections: [
+            {
+              heading: "What it is",
+              body: "A Mini App is a small web application that opens inside Telegram on top of the chat. It looks like an app: a catalogue with photos, filters, a cart, checkout. Nothing to download and no sign-up: Telegram already knows the customer's name, and they share their phone number with one tap. The order lands with you in Telegram or in a spreadsheet straight away."
+            },
+            {
+              heading: "Why it beats a regular bot",
+              body: "A regular bot talks through buttons and messages: choose a category, choose a product, press «Next». For three products that is bearable; for a hundred it is torture. A Mini App shows the catalogue the way a website does: scroll, look at photos, add to cart. It feels familiar, so customers do not abandon the order halfway."
+            },
+            {
+              heading: "Why it beats a website",
+              body: "A website has to be found, opened and remembered. A Mini App lives where the customer already spends their time: in Telegram. You can pin the link in your channel, send it in a broadcast, put it in your profile description. A repeat order takes two taps: open the bot, press the button. You can also send the customer order-status updates or a new offer right in the chat."
+            },
+            {
+              heading: "Who it suits",
+              body: "Shops with regular customers: groceries, household goods, cosmetics, flowers, cafés with delivery. Businesses that already have a Telegram channel with subscribers and get orders in private messages. Booking-based services: salons, craftsmen, car washes. If you sell one-off expensive items and customers come from Google, a website will serve you better — but a Mini App can be added to it."
+            },
+            {
+              heading: "Cost and timeline",
+              body: "A simple Mini App with a catalogue and orders delivered to Telegram takes one to two weeks. Card payments, stock tracking or a personal account with order history take longer. Products can be loaded from a spreadsheet or from your website, so there is no need to retype them. The price depends on the features; I will give an exact figure after a short conversation about your business."
+            }
+          ],
+          outro: "I have a working Mini App example you can open and try: catalogue, cart, checkout. Write to me — I will show it and explain how it would look for your shop."
+        },
+        ro: {
+          title: "Telegram Mini App: un magazin direct în Telegram",
+          excerpt: "Catalog, coș și comandă care se deschid în Telegram cu un singur buton, fără aplicații de instalat și fără site. Cui i se potrivește și prin ce diferă de un bot obișnuit.",
+          readTime: "5 min",
+          ctaLabel: "Vreau un Mini App",
+          intro: "În Transnistria și Moldova oamenii comandă prin mesagerie mai mult decât prin site-uri. Clientul scrie în Telegram «aveți asta?», primește o fotografie, apoi prețul, apoi întrebarea despre adresă. Cinci mesaje pentru o comandă, toate scrise manual. Un Mini App elimină această corespondență: clientul apasă un buton în bot și ajunge într-un magazin complet, fără să iasă din Telegram.",
+          sections: [
+            {
+              heading: "Ce este",
+              body: "Un Mini App este o mică aplicație web care se deschide în Telegram, peste chat. Arată ca o aplicație: catalog cu fotografii, filtre, coș, finalizarea comenzii. Nu trebuie descărcat nimic și nici înregistrare: Telegram știe deja numele clientului, iar numărul de telefon îl transmite cu un singur buton. Comanda îți ajunge imediat în Telegram sau într-un tabel."
+            },
+            {
+              heading: "De ce e mai bun decât un bot obișnuit",
+              body: "Un bot obișnuit comunică prin butoane și mesaje: alege categoria, alege produsul, apasă «Mai departe». Pentru trei produse e suportabil, pentru o sută e un chin. Mini App arată catalogul ca pe un site: derulezi, te uiți la poze, pui în coș. E familiar pentru cumpărător, așa că nu abandonează comanda la jumătate."
+            },
+            {
+              heading: "De ce e mai bun decât un site",
+              body: "Un site trebuie găsit, deschis, ținut minte. Mini App trăiește acolo unde clientul își petrece oricum timpul: în Telegram. Linkul poate fi fixat în canal, trimis într-o difuzare, pus în descrierea profilului. O comandă repetată înseamnă două atingeri: deschizi botul, apeși butonul. În plus, poți trimite clientului notificări despre statutul comenzii sau o promoție nouă direct în chat."
+            },
+            {
+              heading: "Cui i se potrivește",
+              body: "Magazinelor cu clienți fideli: alimente, produse de uz casnic, cosmetică, flori, cafenele cu livrare. Celor care au deja un canal de Telegram cu abonați și primesc comenzi în privat. Serviciilor cu programare: saloane, meșteri, spălătorii auto. Dacă vinzi produse scumpe, cumpărate o singură dată, iar clienții vin din Google, un site îți va fi mai util — dar Mini App se poate adăuga la el."
+            },
+            {
+              heading: "Cât costă și în cât timp se face",
+              body: "Un Mini App simplu, cu catalog și comenzi trimise în Telegram, se face în una-două săptămâni. Plata cu cardul, evidența stocului sau un cont personal cu istoricul comenzilor cer mai mult timp. Produsele pot fi încărcate dintr-un tabel sau de pe site-ul tău, nu e nevoie să le introduci din nou. Prețul depinde de funcții; îți spun suma exactă după o scurtă discuție despre afacerea ta."
+            }
+          ],
+          outro: "Am un exemplu funcțional de Mini App pe care îl poți deschide și încerca: catalog, coș, comandă. Scrie-mi — ți-l arăt și îți explic cum ar arăta pentru magazinul tău."
+        }
+      }
+  },
+  {
+      slug: "crm-dlya-malogo-biznesa",
+      emoji: "🗂️",
+      date: "2026-12-03",
+      ctaHref: "/#contact",
+      i18n: {
+        ru: {
+          title: "CRM для малого бизнеса: когда пора уходить от тетради и Excel",
+          excerpt: "Клиенты в блокноте, заявки в мессенджерах, телефоны в Excel. Как понять, что бизнесу нужна CRM, что в ней должно быть и почему не стоит брать самую навороченную.",
+          readTime: "6 мин",
+          ctaLabel: "Обсудить CRM",
+          intro: "Почти у каждого малого бизнеса клиентская база начинается с тетради. Потом появляется таблица в Excel, потом заметки в телефоне, потом часть заявок живёт в Telegram, часть в Viber, а часть в голове у менеджера, который ушёл в отпуск. Всё работает, пока клиентов немного. А потом кто-то кому-то не перезвонил, и выясняется это только через неделю.",
+          sections: [
+            {
+              heading: "Признаки, что пора",
+              body: "Вы не можете быстро ответить, сколько заявок было за прошлый месяц и сколько из них стали продажами. Клиент звонит повторно, а вы не помните, о чём говорили в прошлый раз. Менеджеры ведут каждый свой список, и при увольнении контакты уходят вместе с человеком. Заявки теряются между мессенджерами. Если узнали хотя бы два пункта — тетрадь вы уже переросли."
+            },
+            {
+              heading: "Что такое CRM без умных слов",
+              body: "Это общая база клиентов, где у каждого есть карточка: имя, телефон, что хотел, о чём договорились, когда перезвонить. Плюс список сделок со статусами: новая заявка, в работе, ждём оплату, закрыта. Каждый сотрудник видит свою работу, руководитель видит всё. И главное: система сама напоминает, кому и когда позвонить, поэтому ничего не забывается."
+            },
+            {
+              heading: "Почему не стоит брать самую навороченную",
+              body: "Большие CRM умеют сотню вещей, и для команды из трёх-пяти человек это проблема, а не плюс. Сотрудники путаются, заполняют карточки через раз, и через месяц все снова ведут Excel, а дорогая подписка продолжает списываться. Для малого бизнеса лучше простая система, в которой есть только нужное, и которой реально пользуются каждый день."
+            },
+            {
+              heading: "Безопасность базы",
+              body: "Клиентская база — один из самых ценных активов бизнеса, и утекает она чаще всего не через хакеров, а через своих. Хорошая CRM даёт каждому сотруднику доступ только к его клиентам, ведёт журнал, кто что смотрел и выгружал, и не позволяет одним кликом скачать всю базу. Ещё стоит подумать, где хранятся данные: на своём сервере или в облаке, и в какой стране это облако."
+            },
+            {
+              heading: "Готовая или своя",
+              body: "Готовую CRM можно запустить за день, но придётся подстраиваться под её логику и платить за каждого пользователя каждый месяц. Своя делается дольше, зато работает ровно так, как устроен ваш бизнес, данные лежат у вас, а ежемесячных платежей за места нет. Для типовых продаж обычно хватает готовой. Если процесс нестандартный или важна полная защита базы, есть смысл сделать свою."
+            }
+          ],
+          outro: "Я делаю простые CRM для небольших команд: клиенты, статусы, напоминания, роли и защита базы от выгрузки. Напишите — расскажу, что подойдёт именно вам, готовое решение или своя система."
+        },
+        en: {
+          title: "CRM for a small business: when to move on from notebooks and Excel",
+          excerpt: "Clients in a notebook, enquiries in messengers, phone numbers in Excel. How to tell your business needs a CRM, what it should include and why the most feature-packed one is a bad choice.",
+          readTime: "6 min",
+          ctaLabel: "Discuss a CRM",
+          intro: "Almost every small business starts its client base in a notebook. Then comes an Excel sheet, then notes on a phone, then some enquiries live in Telegram, some in Viber, and some in the head of a manager who has gone on holiday. It all works while there are few clients. Then someone fails to call someone back, and you only find out a week later.",
+          sections: [
+            {
+              heading: "Signs it is time",
+              body: "You cannot quickly say how many enquiries came in last month and how many turned into sales. A client calls again and you do not remember what you discussed last time. Each manager keeps their own list, and when someone leaves, the contacts leave with them. Enquiries get lost between messengers. If two of these sound familiar, you have already outgrown the notebook."
+            },
+            {
+              heading: "What a CRM is, without the jargon",
+              body: "A shared client base where everyone has a card: name, phone, what they wanted, what was agreed, when to call back. Plus a list of deals with statuses: new enquiry, in progress, awaiting payment, closed. Each employee sees their own work; the owner sees everything. Most importantly, the system reminds you whom to call and when, so nothing slips."
+            },
+            {
+              heading: "Why not to pick the most feature-packed one",
+              body: "Big CRMs can do a hundred things, and for a team of three to five people that is a problem rather than a benefit. Staff get confused, fill in the cards every other time, and a month later everyone is back in Excel while the expensive subscription keeps billing. A small business is better off with a simple system that contains only what is needed and that people actually use every day."
+            },
+            {
+              heading: "Keeping the database safe",
+              body: "A client base is one of a business's most valuable assets, and it leaks far more often through insiders than through hackers. A good CRM gives each employee access only to their own clients, keeps a log of who viewed and exported what, and does not let anyone download the whole base in one click. It is also worth thinking about where the data is stored: on your own server or in the cloud, and in which country that cloud is."
+            },
+            {
+              heading: "Off-the-shelf or custom",
+              body: "An off-the-shelf CRM can be running in a day, but you have to adapt to its logic and pay for every user every month. A custom one takes longer, but it works exactly the way your business does, the data stays with you, and there are no monthly per-seat fees. For standard sales an off-the-shelf tool is usually enough. If your process is unusual or full protection of the base matters, a custom system makes sense."
+            }
+          ],
+          outro: "I build simple CRMs for small teams: clients, statuses, reminders, roles and protection against bulk export of the base. Write to me and I will tell you what fits you best, a ready-made tool or your own system."
+        },
+        ro: {
+          title: "CRM pentru afaceri mici: când e timpul să renunți la caiet și Excel",
+          excerpt: "Clienți în caiet, cereri în mesagerie, numere de telefon în Excel. Cum îți dai seama că afacerea are nevoie de un CRM, ce trebuie să conțină și de ce nu merită să alegi cel mai complicat.",
+          readTime: "6 min",
+          ctaLabel: "Discutăm despre CRM",
+          intro: "Aproape fiecare afacere mică își începe baza de clienți într-un caiet. Apoi apare un tabel Excel, apoi notițe în telefon, apoi o parte din cereri stau în Telegram, o parte în Viber, iar o parte în capul managerului plecat în concediu. Totul merge cât timp clienții sunt puțini. Apoi cineva nu sună înapoi pe cineva, iar afli abia peste o săptămână.",
+          sections: [
+            {
+              heading: "Semne că e momentul",
+              body: "Nu poți spune repede câte cereri au fost luna trecută și câte au devenit vânzări. Un client sună din nou, iar tu nu-ți amintești despre ce ați vorbit ultima dată. Fiecare manager își ține propria listă, iar când pleacă cineva, contactele pleacă odată cu el. Cererile se pierd între aplicațiile de mesagerie. Dacă te regăsești în cel puțin două puncte, ai depășit deja caietul."
+            },
+            {
+              heading: "Ce este un CRM, fără cuvinte complicate",
+              body: "O bază comună de clienți în care fiecare are o fișă: nume, telefon, ce a dorit, ce s-a convenit, când trebuie sunat înapoi. Plus o listă de tranzacții cu statusuri: cerere nouă, în lucru, așteptăm plata, închisă. Fiecare angajat își vede munca, conducătorul vede tot. Și, cel mai important, sistemul îți amintește singur pe cine și când să suni, așa că nimic nu se uită."
+            },
+            {
+              heading: "De ce nu merită să alegi cel mai complicat",
+              body: "CRM-urile mari știu să facă o sută de lucruri, iar pentru o echipă de trei-cinci oameni asta e o problemă, nu un avantaj. Angajații se încurcă, completează fișele din când în când, iar peste o lună toți lucrează din nou în Excel, în timp ce abonamentul scump se plătește în continuare. Pentru o afacere mică e mai bun un sistem simplu, cu exact ce e nevoie, pe care oamenii îl folosesc cu adevărat în fiecare zi."
+            },
+            {
+              heading: "Siguranța bazei de date",
+              body: "Baza de clienți este unul dintre cele mai valoroase bunuri ale afacerii și se scurge mult mai des prin oamenii proprii decât prin hackeri. Un CRM bun îi dă fiecărui angajat acces doar la clienții lui, ține un jurnal cu cine ce a văzut și exportat și nu permite descărcarea întregii baze dintr-un clic. Merită să te gândești și unde sunt stocate datele: pe serverul tău sau în cloud, și în ce țară se află acel cloud."
+            },
+            {
+              heading: "Gata făcut sau propriu",
+              body: "Un CRM gata făcut poate fi pornit într-o zi, dar va trebui să te adaptezi la logica lui și să plătești lunar pentru fiecare utilizator. Unul propriu se face mai greu, în schimb funcționează exact cum e organizată afacerea ta, datele rămân la tine și nu există plăți lunare pe utilizator. Pentru vânzări obișnuite, de regulă ajunge unul gata făcut. Dacă procesul e neobișnuit sau contează protecția completă a bazei, are sens unul propriu."
+            }
+          ],
+          outro: "Fac CRM-uri simple pentru echipe mici: clienți, statusuri, mementouri, roluri și protecția bazei împotriva exportului. Scrie-mi și îți spun ce ți se potrivește: o soluție gata făcută sau un sistem propriu."
+        }
+      }
+  },
+  {
       slug: "tehnicheskoe-zadanie-na-sayt",
       emoji: "📐",
       date: "2026-10-28",
