@@ -34,6 +34,300 @@ export type LocalizedPost = {
 
 export const posts: BlogPost[] = [
   {
+      slug: "onlayn-zapis-klientov",
+      emoji: "📅",
+      date: "2026-12-27",
+      ctaHref: "/#contact",
+      i18n: {
+        ru: {
+          title: "Онлайн-запись клиентов: сайт, Telegram-бот или готовый сервис",
+          excerpt: "Салоны, мастера, клиники и автосервисы теряют клиентов, пока не ответили на звонок. Разбираю три способа принимать записи онлайн и кому какой подходит.",
+          readTime: "5 мин",
+          ctaLabel: "Обсудить онлайн-запись",
+          intro: "Клиент хочет записаться в 23:40, когда вспомнил, что пора стричься. Звонить поздно, писать в директ — непонятно, ответят ли. Он открывает поиск и записывается к тому, у кого можно выбрать время самому. Онлайн-запись нужна не для красоты: она ловит клиентов, которые иначе ушли бы к конкуренту.",
+          sections: [
+            {
+              heading: "Кому это нужно в первую очередь",
+              body: "Всем, кто работает по времени: парикмахерские и барбершопы, маникюр, косметологи, массаж, стоматологии, ветклиники, автосервисы и шиномонтажи, репетиторы, фотостудии. Если вы или администратор полдня отвечаете на «а на завтра есть время?» — запись окупится в первый же месяц."
+            },
+            {
+              heading: "Вариант 1. Готовый сервис записи",
+              body: "Есть сервисы, где можно завести расписание мастеров и получить ссылку на запись за вечер. Плюсы — быстро и недорого на старте. Минусы — ежемесячная плата растёт с числом мастеров, оформление общее для всех, а клиенты ваших конкурентов видят в том же каталоге и вас, и их. Хороший вариант, чтобы попробовать."
+            },
+            {
+              heading: "Вариант 2. Запись на вашем сайте",
+              body: "Форма записи встроена прямо в ваш сайт: клиент выбирает услугу, мастера и свободное время, а вам приходит уведомление. Сайт при этом работает и как реклама: Google показывает его по запросам вроде «маникюр Тирасполь». Абонентской платы за каждого мастера нет, и всё выглядит в вашем стиле."
+            },
+            {
+              heading: "Вариант 3. Telegram-бот",
+              body: "У нас почти у всех есть Telegram, и записаться через бота людям проще, чем ставить приложение. Бот показывает свободное время, принимает запись, сам напоминает клиенту за день и за пару часов — это заметно снижает количество тех, кто «забыл и не пришёл». Мастер получает список записей на день прямо в Telegram."
+            },
+            {
+              heading: "Что должно быть в любой записи",
+              body: "Свободное время показывается честно и сразу обновляется. Клиент получает подтверждение и напоминание. Отменить или перенести можно без звонка. Вы видите все записи в одном месте, а не в трёх мессенджерах и тетради. Если чего-то из этого нет — запись будет создавать путаницу, а не убирать её."
+            }
+          ],
+          outro: "Расскажите, как у вас сейчас записываются клиенты, — подскажу, что подойдёт: сайт, бот или их связка. Делаю онлайн-запись для бизнеса в Тирасполе, Бендерах и по Молдове. Напишите мне."
+        },
+        en: {
+          title: "Online booking for clients: website, Telegram bot or a ready-made service",
+          excerpt: "Salons, specialists, clinics and car services lose clients while the phone goes unanswered. Three ways to take bookings online and who each one suits.",
+          readTime: "5 min",
+          ctaLabel: "Discuss online booking",
+          intro: "A client wants to book at 11:40 pm, when they remember it is time for a haircut. It is too late to call, and it is unclear whether anyone will answer a direct message. So they search and book with whoever lets them pick a time themselves. Online booking is not decoration: it catches clients who would otherwise go to a competitor.",
+          sections: [
+            {
+              heading: "Who needs it most",
+              body: "Anyone who works by appointment: hairdressers and barbers, nail studios, cosmetologists, massage, dentists, vet clinics, car services and tyre shops, tutors, photo studios. If you or your administrator spend half the day answering «do you have a slot tomorrow?», booking pays for itself in the first month."
+            },
+            {
+              heading: "Option 1. A ready-made booking service",
+              body: "There are services where you can set up your specialists' schedules and get a booking link in one evening. The upside is speed and a low starting price. The downside: the monthly fee grows with every specialist, the design is the same for everyone, and your competitors appear in the same catalogue next to you. A good way to try the idea."
+            },
+            {
+              heading: "Option 2. Booking on your own website",
+              body: "The booking form is built into your site: the client picks a service, a specialist and a free slot, and you get a notification. The site also works as advertising, because Google shows it for searches like «manicure Tiraspol». There is no per-specialist subscription, and everything looks like your brand."
+            },
+            {
+              heading: "Option 3. A Telegram bot",
+              body: "Almost everyone here uses Telegram, and booking through a bot is easier for people than installing an app. The bot shows free slots, takes the booking and reminds the client a day and a couple of hours before — which noticeably cuts the «forgot and did not come» cases. The specialist gets the day's bookings right in Telegram."
+            },
+            {
+              heading: "What any booking system must have",
+              body: "Free slots are shown honestly and update instantly. The client gets a confirmation and a reminder. Cancelling or rescheduling works without a phone call. You see all bookings in one place, not across three messengers and a notebook. Without these, booking creates confusion instead of removing it."
+            }
+          ],
+          outro: "Tell me how clients book with you now, and I will suggest what fits: a website, a bot or both together. I build online booking for businesses in Tiraspol, Bender and across Moldova. Write to me."
+        },
+        ro: {
+          title: "Programare online pentru clienți: site, bot Telegram sau serviciu gata făcut",
+          excerpt: "Saloanele, meșterii, clinicile și service-urile auto pierd clienți cât timp nu răspund la telefon. Trei moduri de a primi programări online și cui i se potrivește fiecare.",
+          readTime: "5 min",
+          ctaLabel: "Discutăm programarea online",
+          intro: "Clientul vrea să se programeze la 23:40, când își amintește că e timpul pentru tuns. E prea târziu să sune și nu e clar dacă i se va răspunde în mesaje. Așa că caută și se programează la cel care îi permite să-și aleagă singur ora. Programarea online nu e un decor: ea prinde clienții care altfel ar pleca la concurență.",
+          sections: [
+            {
+              heading: "Cui îi trebuie în primul rând",
+              body: "Tuturor celor care lucrează pe ore: frizerii și barbershop-uri, manichiură, cosmetologi, masaj, stomatologii, clinici veterinare, service-uri auto și vulcanizări, meditatori, studiouri foto. Dacă tu sau administratorul răspundeți jumătate de zi la «aveți loc mâine?», programarea se amortizează din prima lună."
+            },
+            {
+              heading: "Varianta 1. Un serviciu de programare gata făcut",
+              body: "Există servicii unde poți introduce programul meșterilor și primi un link de programare într-o seară. Avantaj — rapid și ieftin la început. Dezavantaj — abonamentul crește cu fiecare meșter, designul e același pentru toți, iar concurenții tăi apar în același catalog lângă tine. O variantă bună pentru a testa ideea."
+            },
+            {
+              heading: "Varianta 2. Programare pe site-ul tău",
+              body: "Formularul de programare este integrat în site: clientul alege serviciul, meșterul și ora liberă, iar tu primești o notificare. Site-ul lucrează totodată ca reclamă, pentru că Google îl afișează la căutări precum «manichiură Tiraspol». Nu există abonament pentru fiecare meșter, iar totul arată în stilul tău."
+            },
+            {
+              heading: "Varianta 3. Bot în Telegram",
+              body: "Aproape toți folosim Telegram, iar programarea printr-un bot e mai simplă pentru oameni decât instalarea unei aplicații. Botul arată orele libere, primește programarea și îi reamintește clientului cu o zi și cu câteva ore înainte — asta reduce vizibil cazurile «am uitat și n-am venit». Meșterul primește lista programărilor pe zi direct în Telegram."
+            },
+            {
+              heading: "Ce trebuie să aibă orice sistem de programare",
+              body: "Orele libere sunt afișate corect și se actualizează imediat. Clientul primește confirmare și memento. Anularea sau mutarea se face fără apel. Tu vezi toate programările într-un singur loc, nu în trei mesagerii și un caiet. Fără acestea, programarea creează confuzie în loc să o elimine."
+            }
+          ],
+          outro: "Spune-mi cum se programează acum clienții tăi și îți voi sugera ce se potrivește: site, bot sau ambele. Fac programare online pentru afaceri din Tiraspol, Bender și din toată Moldova. Scrie-mi."
+        }
+      }
+  },
+  {
+      slug: "sayt-dlya-kafe-s-dostavkoy",
+      emoji: "🍕",
+      date: "2026-12-27",
+      ctaHref: "/#contact",
+      i18n: {
+        ru: {
+          title: "Сайт для кафе и доставки еды: меню, заказ и оплата без посредников",
+          excerpt: "Агрегаторы доставки забирают заметный процент с каждого заказа. Свой сайт или Telegram-бот с меню возвращает эти деньги и клиентов. Что в нём должно быть.",
+          readTime: "6 мин",
+          ctaLabel: "Обсудить сайт для кафе",
+          intro: "У кафе с доставкой обычно три канала заказов: телефон, Instagram и агрегатор. Телефон занят в час пик, в Instagram отвечают через двадцать минут, а агрегатор берёт свой процент с каждого заказа. Свой сайт с меню и корзиной закрывает все три проблемы: клиент заказывает сам, когда удобно, а деньги и база клиентов остаются у вас.",
+          sections: [
+            {
+              heading: "Меню, которое хочется заказать",
+              body: "Главное на сайте кафе — меню с нормальными фотографиями, ценами и весом порции. Не PDF и не картинка с меню из зала, а карточки блюд, которые открываются на телефоне и сразу добавляются в корзину. Хорошие фото продают лучше любого текста: на них не стоит экономить."
+            },
+            {
+              heading: "Заказ в три касания",
+              body: "Выбрал блюда, указал адрес и телефон, подтвердил. Без регистрации, паролей и десяти полей. Каждый лишний шаг — это клиенты, которые бросили корзину. Повторные заказы ускоряет сохранённый адрес: второй раз человек заказывает за полминуты."
+            },
+            {
+              heading: "Заказы сразу на кухню и в Telegram",
+              body: "Заказ не должен лежать в почте, которую никто не открывает. Он сразу приходит в Telegram администратору или на кухню: состав, адрес, телефон, время доставки. Клиент получает подтверждение, что заказ принят. Так ничего не теряется даже в пятницу вечером."
+            },
+            {
+              heading: "Оплата и зона доставки",
+              body: "Можно принимать оплату наличными курьеру, картой при получении или онлайн. Обязательно покажите на сайте зону доставки, минимальную сумму заказа и стоимость доставки по районам — это частый вопрос, на который клиенты не хотят звонить."
+            },
+            {
+              heading: "Как клиенты найдут сайт",
+              body: "Люди ищут «доставка пиццы Тирасполь» или «суши Бендеры». Сайт с правильными страницами и описаниями появляется в Google по таким запросам, а ещё в Google Картах через бизнес-профиль. Ссылку на сайт ставьте в Instagram, на коробки и чеки: каждый, кто заказал один раз, должен знать, где заказать снова без процента посреднику."
+            }
+          ],
+          outro: "Делаю сайты и Telegram-ботов для кафе, пиццерий и доставки еды в Тирасполе, Бендерах и по Молдове: меню, корзина, заказы в Telegram, оплата. Напишите — посчитаю под ваше меню."
+        },
+        en: {
+          title: "A website for a café and food delivery: menu, ordering and payment without middlemen",
+          excerpt: "Delivery aggregators take a noticeable cut of every order. Your own website or Telegram bot with a menu brings that money and those customers back. What it needs.",
+          readTime: "6 min",
+          ctaLabel: "Discuss a café website",
+          intro: "A café with delivery usually takes orders through three channels: the phone, Instagram and an aggregator. The phone is busy at rush hour, Instagram replies come twenty minutes later, and the aggregator takes its percentage of every order. Your own site with a menu and a cart solves all three: customers order themselves whenever they like, and the money and the customer base stay with you.",
+          sections: [
+            {
+              heading: "A menu people want to order from",
+              body: "The heart of a café website is a menu with proper photos, prices and portion weight. Not a PDF or a picture of the in-house menu, but dish cards that open on a phone and go straight into the cart. Good photos sell better than any text, so do not save on them."
+            },
+            {
+              heading: "Ordering in three taps",
+              body: "Pick dishes, enter an address and phone number, confirm. No registration, passwords or ten form fields. Every extra step means customers abandoning the cart. A saved address speeds up repeat orders: the second time takes half a minute."
+            },
+            {
+              heading: "Orders go straight to the kitchen and Telegram",
+              body: "An order should not sit in an inbox nobody opens. It arrives instantly in Telegram for the administrator or the kitchen: items, address, phone, delivery time. The customer gets a confirmation that the order was accepted. Nothing gets lost, even on a Friday night."
+            },
+            {
+              heading: "Payment and delivery zone",
+              body: "You can take cash to the courier, card on delivery or online payment. Be sure to show the delivery zone, the minimum order and the delivery price by district on the site — customers ask this a lot and do not want to call for it."
+            },
+            {
+              heading: "How customers will find the site",
+              body: "People search for «pizza delivery Tiraspol» or «sushi Bender». A site with the right pages and descriptions appears in Google for those searches, and in Google Maps through a business profile. Put the link in Instagram, on boxes and receipts: everyone who ordered once should know where to order again without paying a middleman."
+            }
+          ],
+          outro: "I build websites and Telegram bots for cafés, pizzerias and food delivery in Tiraspol, Bender and across Moldova: menu, cart, orders in Telegram, payment. Write to me and I will estimate it for your menu."
+        },
+        ro: {
+          title: "Site pentru cafenea și livrare de mâncare: meniu, comandă și plată fără intermediari",
+          excerpt: "Agregatoarele de livrare iau un procent vizibil din fiecare comandă. Propriul site sau bot Telegram cu meniu îți aduce înapoi acești bani și clienții. Ce trebuie să conțină.",
+          readTime: "6 min",
+          ctaLabel: "Discutăm site-ul cafenelei",
+          intro: "O cafenea cu livrare primește de obicei comenzi pe trei canale: telefon, Instagram și un agregator. Telefonul e ocupat la ora de vârf, în Instagram se răspunde după douăzeci de minute, iar agregatorul ia procentul său din fiecare comandă. Propriul site cu meniu și coș rezolvă toate trei: clientul comandă singur când îi convine, iar banii și baza de clienți rămân la tine.",
+          sections: [
+            {
+              heading: "Un meniu din care vrei să comanzi",
+              body: "Principalul pe site-ul unei cafenele este meniul cu fotografii bune, prețuri și gramajul porției. Nu un PDF sau o poză cu meniul din sală, ci carduri de feluri care se deschid pe telefon și se adaugă imediat în coș. Fotografiile bune vând mai bine decât orice text, nu economisi la ele."
+            },
+            {
+              heading: "Comanda în trei atingeri",
+              body: "Alegi felurile, indici adresa și telefonul, confirmi. Fără înregistrare, parole și zece câmpuri. Fiecare pas în plus înseamnă clienți care abandonează coșul. Adresa salvată grăbește comenzile repetate: a doua oară omul comandă în jumătate de minut."
+            },
+            {
+              heading: "Comenzile ajung direct în bucătărie și în Telegram",
+              body: "Comanda nu trebuie să stea într-un e-mail pe care nu-l deschide nimeni. Ea ajunge imediat în Telegram la administrator sau în bucătărie: componență, adresă, telefon, ora livrării. Clientul primește confirmarea că a fost acceptată. Nimic nu se pierde, nici vineri seara."
+            },
+            {
+              heading: "Plata și zona de livrare",
+              body: "Poți accepta numerar la curier, card la primire sau plată online. Arată neapărat pe site zona de livrare, suma minimă și prețul livrării pe cartiere — e o întrebare frecventă pentru care clienții nu vor să sune."
+            },
+            {
+              heading: "Cum vor găsi clienții site-ul",
+              body: "Oamenii caută «livrare pizza Tiraspol» sau «sushi Bender». Un site cu paginile și descrierile potrivite apare în Google la astfel de căutări, iar în Google Maps — prin profilul de afacere. Pune linkul în Instagram, pe cutii și bonuri: oricine a comandat o dată trebuie să știe unde să comande din nou fără procentul intermediarului."
+            }
+          ],
+          outro: "Fac site-uri și boți Telegram pentru cafenele, pizzerii și livrare de mâncare în Tiraspol, Bender și în toată Moldova: meniu, coș, comenzi în Telegram, plată. Scrie-mi și calculez pentru meniul tău."
+        }
+      }
+  },
+  {
+      slug: "avtomatizaciya-biznesa-2027",
+      emoji: "⚙️",
+      date: "2026-12-27",
+      ctaHref: "/#contact",
+      i18n: {
+        ru: {
+          title: "Автоматизация малого бизнеса в 2027: что можно отдать программам",
+          excerpt: "Январь — хорошее время навести порядок. Пять рутинных задач, которые в малом бизнесе до сих пор делают руками, хотя их давно можно поручить программе или боту.",
+          readTime: "5 мин",
+          ctaLabel: "Обсудить автоматизацию",
+          intro: "В январе спрос обычно затихает, и у владельца бизнеса наконец появляется время подумать не о том, как пережить завтра, а о том, как работать проще. Хороший вопрос на начало года: что из того, что вы делаете каждый день руками, можно поручить программе? Обычно таких задач находится больше, чем кажется.",
+          sections: [
+            {
+              heading: "Ответы на одинаковые вопросы",
+              body: "«Сколько стоит?», «Есть в наличии?», «Во сколько работаете?», «Где вы находитесь?» — до половины сообщений клиентов повторяются слово в слово. Telegram-бот или AI-ассистент отвечает на них сразу и круглосуточно, а сложные вопросы передаёт вам. Вы перестаёте отвлекаться, а клиент не ждёт ответа до утра."
+            },
+            {
+              heading: "Заявки и заказы в одном месте",
+              body: "Когда заявки приходят в WhatsApp, Instagram, на почту и по телефону, часть из них теряется. Простая CRM собирает всё в один список: кто обратился, что хотел, на каком этапе. Видно, кому перезвонить, а кто уже купил. Это самая быстро окупаемая автоматизация для любого бизнеса."
+            },
+            {
+              heading: "Напоминания клиентам",
+              body: "Напомнить о записи, о том, что пора на повторное обслуживание, о неоплаченном счёте. Руками это делают от случая к случаю, программа — всегда. Автоматические напоминания в Telegram заметно уменьшают неявки и возвращают клиентов, которые просто забыли о вас."
+            },
+            {
+              heading: "Отчёты, которые собираются сами",
+              body: "Сколько было заказов за неделю, какой средний чек, что продаётся лучше, какой менеджер сколько закрыл. Если сейчас вы сводите это в Excel вечером в воскресенье, отчёт можно получать в Telegram сам по себе — каждый день или каждую неделю."
+            },
+            {
+              heading: "С чего начать",
+              body: "Не нужно автоматизировать всё сразу. Запишите на неделю, на что уходит ваше время и время сотрудников. Выберите одну задачу, которая повторяется чаще всего и раздражает больше всего, — с неё и начните. Маленькая автоматизация, которая работает, лучше большой системы, которая полгода в разработке."
+            }
+          ],
+          outro: "Делаю Telegram-ботов, CRM и AI-ассистентов для малого бизнеса в Тирасполе, Бендерах и по Молдове. Расскажите, что отнимает у вас больше всего времени, — подскажу, как это упростить."
+        },
+        en: {
+          title: "Small business automation in 2027: what you can hand over to software",
+          excerpt: "January is a good time to tidy up. Five routine tasks small businesses still do by hand, even though a program or a bot could have taken them over long ago.",
+          readTime: "5 min",
+          ctaLabel: "Discuss automation",
+          intro: "Demand usually quiets down in January, and a business owner finally has time to think not about surviving tomorrow but about working more simply. A good question for the start of the year: what do you do by hand every day that a program could do instead? Usually there are more such tasks than it seems.",
+          sections: [
+            {
+              heading: "Answering the same questions",
+              body: "«How much is it?», «Is it in stock?», «What are your hours?», «Where are you?» — up to half of customer messages repeat word for word. A Telegram bot or an AI assistant answers them instantly and around the clock, and hands the tricky questions to you. You stop getting distracted, and the customer does not wait until morning."
+            },
+            {
+              heading: "Enquiries and orders in one place",
+              body: "When enquiries come through WhatsApp, Instagram, email and the phone, some get lost. A simple CRM gathers everything into one list: who contacted you, what they wanted, at what stage. You can see who to call back and who has already bought. It is the fastest-paying automation for any business."
+            },
+            {
+              heading: "Reminders for customers",
+              body: "Remind about an appointment, about the next service, about an unpaid invoice. People do it now and then; a program does it every time. Automatic Telegram reminders noticeably cut no-shows and bring back customers who simply forgot about you."
+            },
+            {
+              heading: "Reports that build themselves",
+              body: "How many orders this week, the average ticket, what sells best, how much each manager closed. If you currently put this together in Excel on Sunday evening, the report can arrive in Telegram on its own — daily or weekly."
+            },
+            {
+              heading: "Where to start",
+              body: "You do not need to automate everything at once. For one week, write down what your time and your staff's time goes to. Pick the task that repeats most and annoys most, and start there. A small automation that works beats a big system that has been in development for six months."
+            }
+          ],
+          outro: "I build Telegram bots, CRMs and AI assistants for small businesses in Tiraspol, Bender and across Moldova. Tell me what takes up most of your time, and I will suggest how to make it simpler."
+        },
+        ro: {
+          title: "Automatizarea micilor afaceri în 2027: ce poți lăsa pe seama programelor",
+          excerpt: "Ianuarie e un moment bun pentru a face ordine. Cinci sarcini de rutină pe care micile afaceri încă le fac manual, deși de mult le-ar putea prelua un program sau un bot.",
+          readTime: "5 min",
+          ctaLabel: "Discutăm automatizarea",
+          intro: "În ianuarie cererea de obicei scade, iar proprietarul afacerii are în sfârșit timp să se gândească nu la cum să treacă ziua de mâine, ci la cum să lucreze mai simplu. O întrebare bună pentru început de an: ce faci manual în fiecare zi și ar putea face un program în locul tău? De obicei astfel de sarcini sunt mai multe decât pare.",
+          sections: [
+            {
+              heading: "Răspunsuri la aceleași întrebări",
+              body: "«Cât costă?», «Este în stoc?», «Ce program aveți?», «Unde vă aflați?» — până la jumătate din mesajele clienților se repetă cuvânt cu cuvânt. Un bot Telegram sau un asistent AI le răspunde imediat și non-stop, iar întrebările complicate ți le transmite ție. Nu mai ești distras, iar clientul nu așteaptă până dimineață."
+            },
+            {
+              heading: "Cereri și comenzi într-un singur loc",
+              body: "Când cererile vin prin WhatsApp, Instagram, e-mail și telefon, o parte se pierd. Un CRM simplu adună totul într-o listă: cine a scris, ce a vrut, în ce etapă e. Se vede pe cine trebuie să suni și cine a cumpărat deja. Este automatizarea care se amortizează cel mai repede în orice afacere."
+            },
+            {
+              heading: "Mementouri pentru clienți",
+              body: "Să amintești de programare, de următoarea revizie, de o factură neachitată. Oamenii o fac din când în când, programul — mereu. Mementourile automate în Telegram reduc vizibil neprezentările și aduc înapoi clienții care pur și simplu au uitat de tine."
+            },
+            {
+              heading: "Rapoarte care se fac singure",
+              body: "Câte comenzi au fost săptămâna aceasta, bonul mediu, ce se vinde mai bine, cât a închis fiecare manager. Dacă acum aduni asta în Excel duminică seara, raportul poate veni singur în Telegram — zilnic sau săptămânal."
+            },
+            {
+              heading: "De unde să începi",
+              body: "Nu trebuie să automatizezi totul deodată. Notează timp de o săptămână pe ce se duce timpul tău și al angajaților. Alege sarcina care se repetă cel mai des și enervează cel mai mult și începe cu ea. O automatizare mică ce funcționează e mai bună decât un sistem mare aflat de jumătate de an în dezvoltare."
+            }
+          ],
+          outro: "Fac boți Telegram, CRM-uri și asistenți AI pentru mici afaceri din Tiraspol, Bender și din toată Moldova. Spune-mi ce îți ia cel mai mult timp și îți voi sugera cum să simplifici."
+        }
+      }
+  },
+  {
       slug: "sayt-k-prazdnichnym-prodazham",
       emoji: "🎁",
       date: "2026-12-03",
